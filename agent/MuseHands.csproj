@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>MuseHands</AssemblyName>
+    <RootNamespace>MuseHands</RootNamespace>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- UIAutomation reference assemblies come from the WindowsDesktop ref pack,
+         which the SDK downloads automatically for net8.0-windows + UseWindowsForms.
+         (The pack is a DotnetPlatform package, so it cannot be a PackageReference;
+         the references below point into the NuGet cache instead.) -->
+    <Reference Include="UIAutomationClient">
+      <HintPath>$(NuGetPackageRoot)/microsoft.windowsdesktop.app.ref/8.0.11/ref/net8.0/UIAutomationClient.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationTypes">
+      <HintPath>$(NuGetPackageRoot)/microsoft.windowsdesktop.app.ref/8.0.11/ref/net8.0/UIAutomationTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <HintPath>$(NuGetPackageRoot)/microsoft.windowsdesktop.app.ref/8.0.11/ref/net8.0/WindowsBase.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationProvider">
+      <HintPath>$(NuGetPackageRoot)/microsoft.windowsdesktop.app.ref/8.0.11/ref/net8.0/UIAutomationProvider.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
